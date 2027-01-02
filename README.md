@@ -148,33 +148,30 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
   </tr>  
   <tr> 
     <td width="50%" valign="top">
-      <h3>📦 <a href="https://github.com/Md-Akram-Khan/StockHub">StockHub</a> · <a href="https://stock-hub-eight.vercel.app/">live</a></h3>
+      <h3>📦 <a href="https://github.com/Clear20-22/StockHub">StockHub</a></h3>
+      <p><b>👥 Team project</b> · 2 members</p>
       <p>
-       <ul>
-          <li>Lets customers apply for warehouse storage space, track their stored inventory and explore real-time cubic capacity across branches.</li>
-          <li>Gives employees a workspace to approve or reject storage applications, manage duty assignments and audit stock levels.</li>
-          <li>Provides admins with full inventory CRUD, bulk imports, branch provisioning and user and role administration with audit logs.</li>
-          <li>Prevents lost updates in concurrent operations through optimistic locking and Unit of Work transactions.</li>
-          <li>Secures access with dual-token JWT authentication, bcrypt hashing and role-based access control across three user roles.</li>
+        <ul>
+          <li>Lets customers apply for warehouse storage, upload documents, request item storage and explore branch capacity.</li>
+          <li>Gives employees a workspace to review applications, manage stock, complete assignments, track work time and view reports.</li>
+          <li>Lets admins manage inventory, branches, users and staff assignments.</li>
+          <li>Records inward, outward and adjustment stock changes, and blocks dispatching more than is available.</li>
+          <li>Controls access for customers, employees and admins with JWT sessions in httpOnly cookies and bcrypt password hashing.</li>
         </ul>
-       </p>
-        <img src="https://img.shields.io/badge/React%2018-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/React%20Router%20v7-CA4245?style=flat-square&logo=reactrouter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-        <img src="https://img.shields.io/badge/Lucide-F56565?style=flat-square&logo=lucide&logoColor=white" />
-        <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
-        <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/Uvicorn-499848?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Pydantic%20v2-E92063?style=flat-square&logo=pydantic&logoColor=white" />
-        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-        <img src="https://img.shields.io/badge/bcrypt-338033?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+      <p><b>🙋 My contribution:</b> moved users and goods from SQLite to MongoDB and built the backend APIs for sign-in, user management, stock, storage applications, assignments and time tracking. Added role checks, login throttling and private file uploads with expiring links. Also built the goods, user management and application review pages.</p>
+        <img src="https://img.shields.io/badge/React%2018-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 18" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/React%20Router%20v7-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router v7" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
     </td>
     <td width="50%" valign="top">
       <h3>💊 <a href="https://github.com/Md-Akram-Khan/DrugScript">DrugScript</a></h3>
