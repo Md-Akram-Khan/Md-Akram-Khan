@@ -63,7 +63,7 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
   <tr>
     <td colspan="2" valign="top">
       <h3>🏛️ <a href="https://github.com/hasanmehediii/GovCopilot/tree/dev">GovCopilot</a> · <a href="https://govcopilot-bd.vercel.app">live</a></h3>
-      <p><b>👥 Team project</b> · 5 members · built during a hackathon</p>
+      <p><b>👥 Team project</b> · DU_Prompt&amp;Pray, 5 members<br /><b>🏆 Finalist</b> · Idea to Unicorn: <a href="https://cloudcampbd.com/ai-builders-congress">International AI Builders Congress 2026</a> · CivicSphere AI domain</p>
       <p>
         <ul>
           <li>Answers policy questions in Bangla and English, linking each answer to the exact passage and page of the official government PDF.</li>
