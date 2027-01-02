@@ -34,6 +34,16 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
   <img src="https://skillicons.dev/icons?i=py,cpp,java,js,ts,dart&theme=dark" alt="Languages" />
 </p>
 
+<p align="center"><b>AI &amp; ML</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/RAG-C1121F?style=for-the-badge&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" alt="Groq" />
+</p>
+
 <p align="center"><b>Frontend &amp; mobile</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,flutter&theme=dark" alt="Frontend and mobile" />
@@ -92,30 +102,25 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/Md-Akram-Khan/Electricity-Billing-System">Electricity Billing System</a></h3>
-      <p><b>👤 Solo project</b> · second-year OOP course project</p>
+      <h3>🚑 <a href="https://github.com/Md-Akram-Khan/Emergency-Resources-Allocation">Chattogram Emergency Response</a></h3>
+      <p><b>👤 Solo project</b> · AI lab course project</p>
       <p>
         <ul>
-          <li>Calculates bills from Bangladesh's BERC slab tariffs, with demand charge, VAT, meter rent and late fees.</li>
-          <li>Creates bills from a meter photo: an offline image reader written in plain Java reads the display and matches the meter number.</li>
-          <li>Takes online payments through SSLCommerz (bKash, Nagad, Rocket and cards) and marks a bill paid only after server-side verification.</li>
-          <li>Flags suspicious bills, explains why a bill changed and forecasts the next one from the current reading.</li>
-          <li>Handles new meter applications with phone OTP and NID card OCR against sample records, plus complaints, notifications and reports.</li>
-          <li>Keeps the database behind a separate API server with role checks, session tokens, login lockout and an audit log.</li>
-          <li>Uses a layered OOP design with interfaces and polymorphism, so a new tariff type is added as one class.</li>
+          <li>Plans emergency response on the real OpenStreetMap road network of Chattogram, with 19,768 junctions and 24,893 road segments.</li>
+          <li>Compares BFS, DFS, UCS, IDS, A* and Greedy Best-First routing under traffic, waterlogging, road condition and night-safety costs.</li>
+          <li>Assigns ambulances, fire trucks and rescue teams as a constraint satisfaction problem, using backjumping, AC-3, MRV, LCV and branch and bound.</li>
+          <li>Models road disruption as a two-player game and compares Minimax, Alpha-Beta pruning and Monte Carlo Tree Search.</li>
+          <li>Replays each search step by step on the map. Alpha-Beta searched 97% fewer nodes than Minimax at depth 7.</li>
+          <li>Includes a JSON API and 110 unit tests, with the CSP solver checked against brute force.</li>
         </ul>
       </p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/Java%20Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java Swing" />
-        <img src="https://img.shields.io/badge/FlatLaf-2675BF?style=flat-square&logoColor=white" alt="FlatLaf" />
-        <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square&logoColor=white" alt="REST API" />
-        <img src="https://img.shields.io/badge/Gson-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gson" />
-        <img src="https://img.shields.io/badge/JDBC-007396?style=flat-square&logoColor=white" alt="JDBC" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-        <img src="https://img.shields.io/badge/SSLCommerz-0C4DA2?style=flat-square&logoColor=white" alt="SSLCommerz" />
-        <img src="https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Auth" />
-        <img src="https://img.shields.io/badge/Tesseract%20OCR-5A5A5A?style=flat-square&logoColor=white" alt="Tesseract OCR" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+        <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap" />
+        <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
     </td>
     <td width="50%" valign="top">
       <h3>🎓 <a href="https://github.com/Clear20-22/Cognify-AI-Powered-Learning-Platform">Cognify</a></h3>
@@ -145,8 +150,54 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
         <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
     </td>
-  </tr>  
-  <tr> 
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐱 CatVision · <a href="https://github.com/Md-Akram-Khan/CatVision-Version-1.1">V1.1</a> · <a href="https://github.com/Md-Akram-Khan/CatVision-Version-2.1">V2.1</a></h3>
+      <p><b>👤 Solo project</b> · based on deep learning course exercises</p>
+      <p>
+        <ul>
+          <li>Classifies uploaded images as cat or not cat and shows the confidence of each prediction.</li>
+          <li><b>V1.1:</b> logistic regression in NumPy, with the sigmoid, cost, gradients and gradient descent written by hand.</li>
+          <li><b>V2.1:</b> a five-layer neural network in NumPy with ReLU and sigmoid layers, forward propagation and backpropagation.</li>
+          <li>Uses no machine learning framework such as PyTorch or scikit-learn.</li>
+          <li>Serves saved model weights through a Flask API, with a React interface for drag-and-drop upload and preview.</li>
+        </ul>
+      </p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/Md-Akram-Khan/Electricity-Billing-System">Electricity Billing System</a></h3>
+      <p><b>👤 Solo project</b> · second-year OOP course project</p>
+      <p>
+        <ul>
+          <li>Calculates bills from Bangladesh's BERC slab tariffs, with demand charge, VAT, meter rent and late fees.</li>
+          <li>Creates bills from a meter photo: an offline image reader written in plain Java reads the display and matches the meter number.</li>
+          <li>Takes online payments through SSLCommerz (bKash, Nagad, Rocket and cards) and marks a bill paid only after server-side verification.</li>
+          <li>Flags suspicious bills, explains why a bill changed and forecasts the next one from the current reading.</li>
+          <li>Handles new meter applications with phone OTP and NID card OCR against sample records, plus complaints, notifications and reports.</li>
+          <li>Keeps the database behind a separate API server with role checks, session tokens, login lockout and an audit log.</li>
+          <li>Uses a layered OOP design with interfaces and polymorphism, so a new tariff type is added as one class.</li>
+        </ul>
+      </p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Java%20Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java Swing" />
+        <img src="https://img.shields.io/badge/FlatLaf-2675BF?style=flat-square&logoColor=white" alt="FlatLaf" />
+        <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square&logoColor=white" alt="REST API" />
+        <img src="https://img.shields.io/badge/Gson-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gson" />
+        <img src="https://img.shields.io/badge/JDBC-007396?style=flat-square&logoColor=white" alt="JDBC" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/SSLCommerz-0C4DA2?style=flat-square&logoColor=white" alt="SSLCommerz" />
+        <img src="https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Auth" />
+        <img src="https://img.shields.io/badge/Tesseract%20OCR-5A5A5A?style=flat-square&logoColor=white" alt="Tesseract OCR" />
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>📦 <a href="https://github.com/Clear20-22/StockHub">StockHub</a></h3>
       <p><b>👥 Team project</b> · 2 members</p>
@@ -199,47 +250,6 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
         <img src="https://img.shields.io/badge/QR%20Codes-000000?style=flat-square&logoColor=white" alt="QR Codes" />
         <img src="https://img.shields.io/badge/Local%20Notifications-FF6F00?style=flat-square&logoColor=white" alt="Local Notifications" />
         <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐱 CatVision · <a href="https://github.com/Md-Akram-Khan/CatVision-Version-1.1">V1.1</a> · <a href="https://github.com/Md-Akram-Khan/CatVision-Version-2.1">V2.1</a></h3>
-      <p><b>👤 Solo project</b> · based on deep learning course exercises</p>
-      <p>
-        <ul>
-          <li>Classifies uploaded images as cat or not cat and shows the confidence of each prediction.</li>
-          <li><b>V1.1:</b> logistic regression in NumPy, with the sigmoid, cost, gradients and gradient descent written by hand.</li>
-          <li><b>V2.1:</b> a five-layer neural network in NumPy with ReLU and sigmoid layers, forward propagation and backpropagation.</li>
-          <li>Uses no machine learning framework such as PyTorch or scikit-learn.</li>
-          <li>Serves saved model weights through a Flask API, with a React interface for drag-and-drop upload and preview.</li>
-        </ul>
-      </p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-    </td>
-     <td width="50%" valign="top">
-      <h3>🚑 <a href="https://github.com/Md-Akram-Khan/Emergency-Resources-Allocation">Chattogram Emergency Response</a></h3>
-      <p><b>👤 Solo project</b> · AI lab course project</p>
-      <p>
-        <ul>
-          <li>Plans emergency response on the real OpenStreetMap road network of Chattogram, with 19,768 junctions and 24,893 road segments.</li>
-          <li>Compares BFS, DFS, UCS, IDS, A* and Greedy Best-First routing under traffic, waterlogging, road condition and night-safety costs.</li>
-          <li>Assigns ambulances, fire trucks and rescue teams as a constraint satisfaction problem, using backjumping, AC-3, MRV, LCV and branch and bound.</li>
-          <li>Models road disruption as a two-player game and compares Minimax, Alpha-Beta pruning and Monte Carlo Tree Search.</li>
-          <li>Replays each search step by step on the map. Alpha-Beta searched 97% fewer nodes than Minimax at depth 7.</li>
-          <li>Includes a JSON API and 110 unit tests, with the CSP solver checked against brute force.</li>
-        </ul>
-      </p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
-        <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap" />
-        <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
     </td>
   </tr>
 </table>
