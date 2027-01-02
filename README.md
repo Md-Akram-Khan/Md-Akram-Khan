@@ -215,21 +215,26 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
     </td>
      <td width="50%" valign="top">
-      <h3>🚑 <a href="https://github.com/Md-Akram-Khan/Chattogram-Emergency-Routing">Chattogram Emergency Routing</a></h3>
+      <h3>🚑 <a href="https://github.com/Md-Akram-Khan/Emergency-Resources-Allocation">Chattogram Emergency Response</a></h3>
+      <p><b>👤 Solo project</b> · AI lab course project</p>
       <p>
         <ul>
-          <li>Simulates emergency vehicle routing across Chattogram using 45 city nodes and 60+ road connections.</li>
-          <li>Implements six search algorithms: BFS, DFS, UCS, IDS, A* and Greedy Best-First Search.</li>
-          <li>Models dynamic traffic congestion, tidal flooding, road conditions and night-safety risks.</li>
-          <li>Features interactive Google Maps visualization and real-time route cost updates.</li>
-          <li>Provides performance comparison charts and CSV report export.</li>
+          <li>Plans emergency response on the real OpenStreetMap road network of Chattogram, with 19,768 junctions and 24,893 road segments.</li>
+          <li>Compares BFS, DFS, UCS, IDS, A* and Greedy Best-First routing under traffic, waterlogging, road condition and night-safety costs.</li>
+          <li>Assigns ambulances, fire trucks and rescue teams as a constraint satisfaction problem, using backjumping, AC-3, MRV, LCV and branch and bound.</li>
+          <li>Models road disruption as a two-player game and compares Minimax, Alpha-Beta pruning and Monte Carlo Tree Search.</li>
+          <li>Replays each search step by step on the map. Alpha-Beta searched 97% fewer nodes than Minimax at depth 7.</li>
+          <li>Includes a JSON API and 110 unit tests, with the CSP solver checked against brute force.</li>
         </ul>
-     </p>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" />
-      <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" />
+      </p>
+      <p><b>🙋 My contribution:</b> designed and built the whole system: the road graph, search algorithms, CSP solver, game-playing agents, interactive map, API and tests. Also ran the experiments and wrote the reports comparing the algorithms.</p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+        <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap" />
+        <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
     </td>
   </tr>
 </table>
