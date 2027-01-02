@@ -174,33 +174,31 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
     </td>
     <td width="50%" valign="top">
-      <h3>💊 <a href="https://github.com/Md-Akram-Khan/DrugScript">DrugScript</a></h3>
+      <h3>💊 <a href="https://github.com/IstiakAR/DrugScript">DrugScript</a></h3>
+      <p><b>👥 Team project</b> · 4 members</p>
       <p>
         <ul>
-        <li>Signs users in securely with Google through Firebase Authentication and manages editable profiles with public profile viewing.</li>
-        <li>Lets patients and doctors create digital prescriptions with diagnosis, medicines and optional images.</li>
-        <li>Shares prescriptions instantly by QR code, with full history of sent and received prescriptions.</li>
-        <li>Provides medicine search with detailed information, plus medication reminders through local notifications.</li>
-        <li>Includes a community chat room, medical report storage, and reviews for top doctors and clinics.</li>
-        <li>Offers early UI prototypes for medicine delivery and ambulance booking with Google Maps location picking.</li>
+          <li>Lets patients and doctors create digital prescriptions with diagnosis, medicines and an optional image.</li>
+          <li>Shares prescriptions by QR code and keeps a history of those sent and received.</li>
+          <li>Searches a medicine database, shows details for each medicine and sets medication reminders on the device.</li>
+          <li>Includes medical report images, a community chat room, and reviews for doctors and clinics.</li>
+          <li>Signs users in with Google through Firebase Authentication.</li>
+          <li>Includes UI prototypes for medicine delivery and ambulance booking with Google Maps.</li>
         </ul>
       </p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-        <img src="https://img.shields.io/badge/GetX-8A2BE2?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Lottie-00DDB3?style=flat-square&logo=lottiefiles&logoColor=white" />
-        <img src="https://img.shields.io/badge/fl__chart-1E88E5?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-        <img src="https://img.shields.io/badge/Google%20Sign--In-4285F4?style=flat-square&logo=google&logoColor=white" />
-        <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" />
-        <img src="https://img.shields.io/badge/Google%20Places%20API-34A853?style=flat-square&logo=google&logoColor=white" />
-        <img src="https://img.shields.io/badge/QR%20Codes-000000?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Local%20Notifications-FF6F00?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Shared%20Preferences-607D8B?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-        <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" />
+      <p><b>🙋 My contribution:</b> built the app's medicine search, and designed the medicine delivery prototype with patient, pharmacy and rider views and a shopping cart. Also built the ambulance booking prototype with patient and driver views, maps and location picking, and worked on the home dashboard.</p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+        <img src="https://img.shields.io/badge/GetX-8A2BE2?style=flat-square&logoColor=white" alt="GetX" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Auth" />
+        <img src="https://img.shields.io/badge/Google%20Sign--In-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Sign-In" />
+        <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
+        <img src="https://img.shields.io/badge/QR%20Codes-000000?style=flat-square&logoColor=white" alt="QR Codes" />
+        <img src="https://img.shields.io/badge/Local%20Notifications-FF6F00?style=flat-square&logoColor=white" alt="Local Notifications" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
     </td>
   </tr>
   <tr>
