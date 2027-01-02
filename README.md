@@ -118,30 +118,32 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
         <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/Md-Akram-Khan/Cognify-AI-Powered-Learning-Platform">Cognify</a></h3>
+      <h3>🎓 <a href="https://github.com/Clear20-22/Cognify-AI-Powered-Learning-Platform">Cognify</a></h3>
+      <p><b>👥 Team project</b> · SimpleBrains, 5 members · CSE-4113 course project</p>
       <p>
         <ul>
-          <li>Delivers context-aware AI tutoring through Groq's Llama 3.3, with automatic failover to Google Gemini and an offline mock provider.</li>
-          <li>Generates adaptive multiple-choice and written exams on any topic.</li>
-          <li>Extracts text from uploaded PDF notes and PPTX slide decks to produce instant study summaries and quizzes.</li>
-          <li>Tracks learner progress with real-time performance analytics, accuracy charts and a dedicated study notes workspace.</li>
+          <li>AI tutor and exam generator running on Groq, with automatic failover to Google Gemini and an offline demo mode.</li>
+          <li>Answers questions about uploaded PDF and PPTX files with page citations, including scanned pages through Bangla and English OCR.</li>
+          <li>Validates AI-generated quiz questions before students see them, and applies daily AI usage limits.</li>
+          <li>Gives teachers courses, classrooms, assignments, timed quizzes and live WebSocket quizzes with a leaderboard.</li>
+          <li>Tracks scores, topic accuracy and weak areas, with a Bangla and English interface.</li>
+          <li>Backed by 350+ backend tests and GitHub Actions CI.</li>
         </ul>
       </p>
-          <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-          <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-          <img src="https://img.shields.io/badge/Tailwind%20CSS%20v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-          <img src="https://img.shields.io/badge/Heroicons-8B5CF6?style=flat-square&logoColor=white" />
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-          <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-          <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" />
-          <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-          <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white" />
-          <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-          <img src="https://img.shields.io/badge/pdfplumber-D32F2F?style=flat-square&logoColor=white" />
-          <img src="https://img.shields.io/badge/python--pptx-B7472A?style=flat-square&logoColor=white" />
-          <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-          <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-          <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <p><b>🙋 My contribution:</b> built accounts and security: role-based access, Google sign-in, email verification, refresh sessions with log out everywhere, login lockout, and data export and deletion. Also built the admin and institution panels, assignments and grading, the teacher dashboard and notes.</p>
+        <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS%20v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logoColor=white" alt="WebSockets" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white" alt="Groq" />
+        <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+        <img src="https://img.shields.io/badge/Tesseract%20OCR-5A5A5A?style=flat-square&logoColor=white" alt="Tesseract OCR" />
+        <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+        <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
     </td>
   </tr>  
   <tr> 
