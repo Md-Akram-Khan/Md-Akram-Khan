@@ -93,29 +93,29 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/Md-Akram-Khan/Electricity-Billing-System">Electricity Billing System</a></h3>
+      <p><b>👤 Solo project</b> · second-year OOP course project</p>
       <p>
         <ul>
-          <li>Calculates bills using Bangladesh's BERC slab tariffs, VAT, demand charges and late fees.</li>
-          <li>Extracts meter readings and verifies meter numbers directly from uploaded photos.</li>
-          <li>Manages customers, meters, bills, complaints, notifications and meter applications.</li>
-          <li>Integrates SSLCommerz for payments via bKash, Nagad, Rocket and bank cards.</li>
-          <li>Provides consumption forecasts, bill explanations, reports, audit logs and role-based access control.</li>
+          <li>Calculates bills from Bangladesh's BERC slab tariffs, with demand charge, VAT, meter rent and late fees.</li>
+          <li>Creates bills from a meter photo: an offline image reader written in plain Java reads the display and matches the meter number.</li>
+          <li>Takes online payments through SSLCommerz (bKash, Nagad, Rocket and cards) and marks a bill paid only after server-side verification.</li>
+          <li>Flags suspicious bills, explains why a bill changed and forecasts the next one from the current reading.</li>
+          <li>Handles new meter applications with phone OTP and NID card OCR against sample records, plus complaints, notifications and reports.</li>
+          <li>Keeps the database behind a separate API server with role checks, session tokens, login lockout and an audit log.</li>
         </ul>
-     </p>
-        <img src="https://img.shields.io/badge/Java%20Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/FlatLaf-2675BF?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Gson-4285F4?style=flat-square&logo=google&logoColor=white" />
-        <img src="https://img.shields.io/badge/JDBC-007396?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/SSLCommerz-0C4DA2?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-        <img src="https://img.shields.io/badge/Tesseract%20OCR-5A5A5A?style=flat-square&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white" />
-        <img src="https://img.shields.io/badge/Apache%20Ant-A81C7D?style=flat-square&logo=apacheant&logoColor=white" />
-        <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logoColor=white" />
+      </p>
+      <p><b>🙋 My contribution:</b> designed and built the whole system: the desktop app, API server, database, billing engine, meter photo reader and payment flow. Organized it in layers, using interfaces and polymorphism so a new tariff type can be added as one class.</p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Java%20Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java Swing" />
+        <img src="https://img.shields.io/badge/FlatLaf-2675BF?style=flat-square&logoColor=white" alt="FlatLaf" />
+        <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square&logoColor=white" alt="REST API" />
+        <img src="https://img.shields.io/badge/Gson-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gson" />
+        <img src="https://img.shields.io/badge/JDBC-007396?style=flat-square&logoColor=white" alt="JDBC" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/SSLCommerz-0C4DA2?style=flat-square&logoColor=white" alt="SSLCommerz" />
+        <img src="https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Auth" />
+        <img src="https://img.shields.io/badge/Tesseract%20OCR-5A5A5A?style=flat-square&logoColor=white" alt="Tesseract OCR" />
     </td>
     <td width="50%" valign="top">
       <h3>🎓 <a href="https://github.com/Clear20-22/Cognify-AI-Powered-Learning-Platform">Cognify</a></h3>
