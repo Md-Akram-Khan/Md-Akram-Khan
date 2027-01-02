@@ -102,9 +102,9 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
           <li>Flags suspicious bills, explains why a bill changed and forecasts the next one from the current reading.</li>
           <li>Handles new meter applications with phone OTP and NID card OCR against sample records, plus complaints, notifications and reports.</li>
           <li>Keeps the database behind a separate API server with role checks, session tokens, login lockout and an audit log.</li>
+          <li>Uses a layered OOP design with interfaces and polymorphism, so a new tariff type is added as one class.</li>
         </ul>
       </p>
-      <p><b>🙋 My contribution:</b> designed and built the whole system: the desktop app, API server, database, billing engine, meter photo reader and payment flow. Organized it in layers, using interfaces and polymorphism so a new tariff type can be added as one class.</p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
         <img src="https://img.shields.io/badge/Java%20Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java Swing" />
         <img src="https://img.shields.io/badge/FlatLaf-2675BF?style=flat-square&logoColor=white" alt="FlatLaf" />
@@ -203,16 +203,22 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐱 <a href="https://github.com/Md-Akram-Khan/CatVision-Version-1.1">CatVision V.1.1</a> · <a href="https://md-akram-khan.github.io/CatVision-Version-1.1/">live</a></h3>
-      <p>Cat vs non-cat image classifier with logistic regression written from scratch in NumPy, served by a Flask API with a React frontend.</p>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <h3>🐱 <a href="https://github.com/Md-Akram-Khan/CatVision-Version-2.1">CatVision V.2.1</a></h3>
-      <p>Cat vs non-cat image classifier with deep neural network written from scratch in NumPy, served by a Flask API with a React frontend.</p>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <h3>🐱 CatVision · <a href="https://github.com/Md-Akram-Khan/CatVision-Version-1.1">V1.1</a> · <a href="https://github.com/Md-Akram-Khan/CatVision-Version-2.1">V2.1</a></h3>
+      <p><b>👤 Solo project</b> · based on deep learning course exercises</p>
+      <p>
+        <ul>
+          <li>Classifies uploaded images as cat or not cat and shows the confidence of each prediction.</li>
+          <li><b>V1.1:</b> logistic regression in NumPy, with the sigmoid, cost, gradients and gradient descent written by hand.</li>
+          <li><b>V2.1:</b> a five-layer neural network in NumPy with ReLU and sigmoid layers, forward propagation and backpropagation.</li>
+          <li>Uses no machine learning framework such as PyTorch or scikit-learn.</li>
+          <li>Serves saved model weights through a Flask API, with a React interface for drag-and-drop upload and preview.</li>
+        </ul>
+      </p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
     </td>
      <td width="50%" valign="top">
       <h3>🚑 <a href="https://github.com/Md-Akram-Khan/Emergency-Resources-Allocation">Chattogram Emergency Response</a></h3>
@@ -227,7 +233,6 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
           <li>Includes a JSON API and 110 unit tests, with the CSP solver checked against brute force.</li>
         </ul>
       </p>
-      <p><b>🙋 My contribution:</b> designed and built the whole system: the road graph, search algorithms, CSP solver, game-playing agents, interactive map, API and tests. Also ran the experiments and wrote the reports comparing the algorithms.</p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
         <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
