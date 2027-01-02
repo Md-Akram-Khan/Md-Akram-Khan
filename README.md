@@ -171,6 +171,34 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
         <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
     </td>
     <td width="50%" valign="top">
+      <h3>🌉 <a href="https://github.com/hasanmehediii/CampusBridge">CampusBridge</a></h3>
+      <p><b>👥 Team project</b> · Team Setu, 4 members · built for a 48-hour hackathon</p>
+      <p>
+        <ul>
+          <li>Connects learning, skill tests and hiring for CSE students in Bangladesh, in English and Bangla.</li>
+          <li>Offers seven learning tracks with lessons, interactive labs and practice questions.</li>
+          <li>Runs timed tests graded on the server, where a pass becomes verified skill evidence.</li>
+          <li>Scores each job match only on verified skills, never CGPA or university, and shows the missing skills with lessons to learn them.</li>
+          <li>Lets recruiters from approved organizations post jobs, review applicants and open the CVs sent to them.</li>
+          <li>Backed by about 200 backend and frontend tests and GitHub Actions CI.</li>
+        </ul>
+      </p>
+      <p><b>🙋 My contribution:</b> built the identity and access layer: session login, roles, rate limiting, organizations with admin approval, and audit logging. Also built student profiles, verified skill records and private CV storage, their frontend pages, backup and restore scripts, and the networking and operating systems content.</p>
+        <img src="https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
+        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Testcontainers-291A3F?style=flat-square&logoColor=white" alt="Testcontainers" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logoColor=white" alt="Playwright" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/Md-Akram-Khan/Electricity-Billing-System">Electricity Billing System</a></h3>
       <p><b>👤 Solo project</b> · second-year OOP course project</p>
       <p>
@@ -196,8 +224,6 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
         <img src="https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Auth" />
         <img src="https://img.shields.io/badge/Tesseract%20OCR-5A5A5A?style=flat-square&logoColor=white" alt="Tesseract OCR" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>📦 <a href="https://github.com/Clear20-22/StockHub">StockHub</a></h3>
       <p><b>👥 Team project</b> · 2 members</p>
@@ -223,33 +249,6 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
         <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
         <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>💊 <a href="https://github.com/IstiakAR/DrugScript">DrugScript</a></h3>
-      <p><b>👥 Team project</b> · 4 members</p>
-      <p>
-        <ul>
-          <li>Lets patients and doctors create digital prescriptions with diagnosis, medicines and an optional image.</li>
-          <li>Shares prescriptions by QR code and keeps a history of those sent and received.</li>
-          <li>Searches a medicine database, shows details for each medicine and sets medication reminders on the device.</li>
-          <li>Includes medical report images, a community chat room, and reviews for doctors and clinics.</li>
-          <li>Signs users in with Google through Firebase Authentication.</li>
-          <li>Includes UI prototypes for medicine delivery and ambulance booking with Google Maps.</li>
-        </ul>
-      </p>
-      <p><b>🙋 My contribution:</b> built the app's medicine search, and designed the medicine delivery prototype with patient, pharmacy and rider views and a shopping cart. Also built the ambulance booking prototype with patient and driver views, maps and location picking, and worked on the home dashboard.</p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-        <img src="https://img.shields.io/badge/GetX-8A2BE2?style=flat-square&logoColor=white" alt="GetX" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Auth" />
-        <img src="https://img.shields.io/badge/Google%20Sign--In-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Sign-In" />
-        <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
-        <img src="https://img.shields.io/badge/QR%20Codes-000000?style=flat-square&logoColor=white" alt="QR Codes" />
-        <img src="https://img.shields.io/badge/Local%20Notifications-FF6F00?style=flat-square&logoColor=white" alt="Local Notifications" />
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
     </td>
   </tr>
 </table>
