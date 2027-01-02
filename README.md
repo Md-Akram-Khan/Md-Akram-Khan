@@ -67,13 +67,14 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
       <p>
         <ul>
           <li>Answers policy questions in Bangla and English, linking each answer to the exact passage and page of the official government PDF.</li>
-          <li>Retrieves evidence through an MCP server and a LangGraph pipeline, then checks the citations and can return <code>not_found</code> when evidence is missing.</li>
-          <li>Combines PostgreSQL full-text search with BGE-M3 vector search using reciprocal rank fusion.</li>
-          <li>Collects official publications, extracts text from Bangla and English scans with OCR, and holds new documents for human review before indexing.</li>
-          <li>Tracks document versions and provides role-based access control and a hash-chained audit log.</li>
+          <li>Runs a RAG pipeline with LangGraph and an MCP server, using hybrid search (PostgreSQL full-text and BGE-M3 vectors with reciprocal rank fusion) and optional cross-encoder reranking.</li>
+          <li>Guards against hallucination by checking quotes, numbers and claims against the source, and returns <code>not_found</code> when evidence is missing.</li>
+          <li>Processes official PDFs in a sandbox with Bangla and English OCR, table extraction and human review before indexing.</li>
+          <li>Explains legal sections in plain language, with reviewer approval, document versioning, role-based access and a hash-chained audit log.</li>
+          <li>Evaluated on 30 Bangla questions: the right page was in the top 5 for 19 of 20 answerable ones, and all 10 unanswerable ones were declined. Backed by 400+ backend tests and CI.</li>
         </ul>
       </p>
-      <p><b>🙋 My contribution:</b> login, sessions, roles and document-level access; document versioning with review and restore; audit events and history; API and Docker security hardening; database backup and restore; and a one-command local launcher.</p>
+      <p><b>🙋 My contribution:</b> secured the AI pipeline with an MCP tool allowlist, permission-filtered retrieval and a block on sending restricted text to external LLMs. Also built login and roles, document versioning with review and restore, audit history, API and Docker hardening, and database backup and restore.</p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
