@@ -61,8 +61,37 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>🏛️ <a href="https://github.com/hasanmehediii/GovCopilot/tree/dev">GovCopilot</a> · <a href="https://govcopilot-bd.vercel.app">live</a></h3>
+      <p><b>👥 Team project</b> · 5 members · built during a hackathon</p>
+      <p>
+        <ul>
+          <li>Answers policy questions in Bangla and English, linking each answer to the exact passage and page of the official government PDF.</li>
+          <li>Retrieves evidence through an MCP server and a LangGraph pipeline, then checks the citations and can return <code>not_found</code> when evidence is missing.</li>
+          <li>Combines PostgreSQL full-text search with BGE-M3 vector search using reciprocal rank fusion.</li>
+          <li>Collects official publications, extracts text from Bangla and English scans with OCR, and holds new documents for human review before indexing.</li>
+          <li>Tracks document versions and provides role-based access control and a hash-chained audit log.</li>
+        </ul>
+      </p>
+      <p><b>🙋 My contribution:</b> login, sessions, roles and document-level access; document versioning with review and restore; audit events and history; API and Docker security hardening; database backup and restore; and a one-command local launcher.</p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
+        <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+        <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white" alt="Groq" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logoColor=white" alt="pgvector" />
+        <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/Tesseract%20OCR-5A5A5A?style=flat-square&logoColor=white" alt="Tesseract OCR" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/Md-Akram-Khan/OOP-project">Electricity Billing System</a></h3>
+      <h3>⚡ <a href="https://github.com/Md-Akram-Khan/Electricity-Billing-System">Electricity Billing System</a></h3>
       <p>
         <ul>
           <li>Calculates bills using Bangladesh's BERC slab tariffs, VAT, demand charges and late fees.</li>
@@ -88,11 +117,11 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
         <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/Md-Akram-Khan/Cognify-AI-Powered-Learning-Platform">Cognify</a> · <a href="https://cognify-ai-powered-learning-platfor.vercel.app">live</a></h3>
+      <h3>🎓 <a href="https://github.com/Md-Akram-Khan/Cognify-AI-Powered-Learning-Platform">Cognify</a></h3>
       <p>
         <ul>
           <li>Delivers context-aware AI tutoring through Groq's Llama 3.3, with automatic failover to Google Gemini and an offline mock provider.</li>
-          <li>Generates adaptive multiple-choice and writen exams on any topic.</li>
+          <li>Generates adaptive multiple-choice and written exams on any topic.</li>
           <li>Extracts text from uploaded PDF notes and PPTX slide decks to produce instant study summaries and quizzes.</li>
           <li>Tracks learner progress with real-time performance analytics, accuracy charts and a dedicated study notes workspace.</li>
         </ul>
@@ -176,19 +205,19 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐱 <a href="https://github.com/Md-Akram-Khan/Hello-ML"> CatVision V.1.1</a> · <a href="https://md-akram-khan.github.io/Hello-ML/">live</a></h3>
+      <h3>🐱 <a href="https://github.com/Md-Akram-Khan/CatVision-Version-1.1">CatVision V.1.1</a> · <a href="https://md-akram-khan.github.io/CatVision-Version-1.1/">live</a></h3>
       <p>Cat vs non-cat image classifier with logistic regression written from scratch in NumPy, served by a Flask API with a React frontend.</p>
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <h3>🐱 <a href="https://github.com/Md-Akram-Khan/Hello-ML"> CatVision V.2.1</a> · <a href="https://md-akram-khan.github.io/Hello-ML/">live</a></h3>
+      <h3>🐱 <a href="https://github.com/Md-Akram-Khan/CatVision-Version-2.1">CatVision V.2.1</a></h3>
       <p>Cat vs non-cat image classifier with deep neural network written from scratch in NumPy, served by a Flask API with a React frontend.</p>
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
     </td>
      <td width="50%" valign="top">
-      <h3>🚑 <a href="https://github.com/Md-Akram-Khan/chattogram-emergency-routing-simulator">Chattogram Emergency Routing</a></h3>
+      <h3>🚑 <a href="https://github.com/Md-Akram-Khan/Chattogram-Emergency-Routing">Chattogram Emergency Routing</a></h3>
       <p>
         <ul>
           <li>Simulates emergency vehicle routing across Chattogram using 45 city nodes and 60+ road connections.</li>
@@ -221,11 +250,6 @@ CS Student @ University of Dhaka | Curious Mind, Problem Solver & Builder | Expl
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Md-Akram-Khan/Md-Akram-Khan/output/dossier.svg" alt="Profile summary: contributions, public repos, years on GitHub, location and a chart of contributions per month" width="100%" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Md-Akram-Khan&show_icons=true&count_private=true&border_radius=6&hide_border=false&border_color=5c0a10&bg_color=050505&title_color=ef3b47&text_color=e8e2d0&icon_color=c1121f" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Md-Akram-Khan&layout=compact&langs_count=8&border_radius=6&hide_border=false&border_color=5c0a10&bg_color=050505&title_color=ef3b47&text_color=e8e2d0&icon_color=c1121f" alt="Top languages" />
 </p>
 
 <p align="center">
